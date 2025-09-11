@@ -16,7 +16,7 @@ INSTALLED_APPS = [
     'users',
     'catalog',
     'cart',
-    'order',
+    'orders',
     'pages',
     'api'
 ]
